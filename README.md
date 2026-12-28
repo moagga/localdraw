@@ -125,4 +125,3 @@ The app applies database migrations on startup. To control when you upgrade, set
 ## Notes
 
 - `docker compose down -v` deletes Caddy's certificate authority, so you would need to trust it again. It does not delete `data/`.
-- If you ran the earlier ExcaliDash setup here, start with `docker compose up -d --remove-orphans`. Its files in `data/pgdata` are left untouched.
