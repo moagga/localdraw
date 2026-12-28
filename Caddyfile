@@ -1,0 +1,5 @@
+draw.local {
+	tls internal
+	encode zstd gzip
+	reverse_proxy excaliself:3000
+}

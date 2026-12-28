@@ -1,0 +1,4 @@
+.env
+data
+caddy-root.crt
+.DS_Store
